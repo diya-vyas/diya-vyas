@@ -23,8 +23,8 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=diya-vyas&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### 📈 My Contributions
+![](https://github-readme-activity-graph.vercel.app/graph?username=diya-vyas&theme=react-dark)
 
 ---
 [![](https://komarev.com/ghpvc/?username=diya-vyas&icon=0&color=0)](https://visitcount.itsvg.in)
