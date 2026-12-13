@@ -1,0 +1,11 @@
+name: Git Koi
+
+on:
+  workflow_dispatch:
+
+jobs:
+  git-koi:
+    runs-on: ubuntu-latest
+    steps:
+      - name: git-profile-koi
+        uses: yalongwastaken/git-koi@v1.0.2
